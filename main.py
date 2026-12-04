@@ -265,7 +265,7 @@ def paint():
     draw_text_center(cx, 584, "SOULBOUND - NEVER TRADABLE, NEVER BURNED", 2, GOLD_BRIGHT)
 
     # ---- melody staff
-    draw_text_center(512, 620, "YOUR MELODY - 8 NOTES", 3, GOLD_BRIGHT)
+    draw_text_center(512, 608, "YOUR MELODY - 8 NOTES", 3, GOLD_BRIGHT)
     staff_top, staff_bot = 660, 700
     for yy in range(staff_top, staff_bot + 1, 10):
         fill_rect(140, yy, 744, 2, MUTED)
